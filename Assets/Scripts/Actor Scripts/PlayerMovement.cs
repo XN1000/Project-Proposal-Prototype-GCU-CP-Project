@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -9,7 +8,7 @@ public class PlayerMovement : MonoBehaviour
 
     private float horizontalSpeed;          // Sideways movement speed value
     private float movementSpeed = 5f;       // Player base movement speed value
-    public float jumpStrength = 5.0f;      // Player jump height value - default 5.0f
+    public float jumpStrength = 5.0f;       // Player jump height value - default 5.0f
     private bool isFacingForward = true;    // Is the player facing forward (right)?
 
 
