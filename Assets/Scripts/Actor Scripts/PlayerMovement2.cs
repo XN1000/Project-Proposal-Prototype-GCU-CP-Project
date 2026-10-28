@@ -14,7 +14,6 @@ public class PlayerMovement2 : MonoBehaviour
 
     void Update()
     {
-        //horizontalSpeed = Input.GetAxisRaw("Horizontal");
         horizontalSpeed = Input.GetAxisRaw("Horizontal-Arrows");
 
         if (Input.GetButtonDown("Jump-Arrow") && IsOnGround())
