@@ -14,14 +14,14 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        horizontalSpeed = Input.GetAxisRaw("Horizontal");
+        horizontalSpeed = Input.GetAxisRaw("Horizontal-Letters");
 
-        if (Input.GetButtonDown("Jump") && IsOnGround())
+        if (Input.GetButtonDown("Jump-Space") && IsOnGround())
         {
             rgdbdy.linearVelocity = new Vector2(rgdbdy.linearVelocity.x, jumpStrength);
         }
 
-        if (Input.GetButtonUp("Jump") && rgdbdy.linearVelocity.y > 0f)
+        if (Input.GetButtonUp("Jump-Space") && rgdbdy.linearVelocity.y > 0f)
         {
             rgdbdy.linearVelocity = new Vector2(rgdbdy.linearVelocity.x, rgdbdy.linearVelocity.y * 0.5f);
         }
