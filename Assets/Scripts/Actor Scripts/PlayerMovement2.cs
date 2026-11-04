@@ -16,12 +16,12 @@ public class PlayerMovement2 : MonoBehaviour
     {
         horizontalSpeed = Input.GetAxisRaw("Horizontal-Arrows");
 
-        if (Input.GetButtonDown("Jump-Arrow") && IsOnGround())
+        if (Input.GetButtonDown("Jump-Arrows") && IsOnGround())
         {
             rgdbdy.linearVelocity = new Vector2(rgdbdy.linearVelocity.x, jumpStrength);
         }
 
-        if (Input.GetButtonUp("Jump-Arrow") && rgdbdy.linearVelocity.y > 0f)
+        if (Input.GetButtonUp("Jump-Arrows") && rgdbdy.linearVelocity.y > 0f)
         {
             rgdbdy.linearVelocity = new Vector2(rgdbdy.linearVelocity.x, rgdbdy.linearVelocity.y * 0.5f);
         }
