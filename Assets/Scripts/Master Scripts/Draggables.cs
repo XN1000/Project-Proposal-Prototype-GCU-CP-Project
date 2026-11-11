@@ -6,6 +6,9 @@ public class Draggables : MonoBehaviour
     private Vector3 mouseDragStartPos;
     private Vector3 spriteDragStartPos;
 
+    public delegate void DragEndDelegate(Draggables draggableObject);
+    public DragEndDelegate dragEndCallback;
+
     private void OnMouseDown()
     {
         isBeingDragged = true;
@@ -24,5 +27,6 @@ public class Draggables : MonoBehaviour
     private void OnMouseUp()
     {
         isBeingDragged = false;
+        dragEndCallback(this);
     }
 }
