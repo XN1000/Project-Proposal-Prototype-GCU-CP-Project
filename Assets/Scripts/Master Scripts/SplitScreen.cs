@@ -1,16 +1,24 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class SplitScreen : MonoBehaviour
+public class SplitScreen : MonoBehaviour, IDragHandler, IBeginDragHandler, IEndDragHandler
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private int gridCount = 4;
+
+    public void OnBeginDrag(PointerEventData eventData)
     {
-        
+        Debug.Log("Item selected.");
     }
 
-    // Update is called once per frame
-    void Update()
+    public void OnDrag(PointerEventData eventData)
     {
-        
+        Debug.Log("Item being dragged.");
+        transform.position = eventData.position;
+    }
+
+    public void OnEndDrag(PointerEventData eventData)
+    {
+        Debug.Log("Item dropped.");
+        transform.position = new Vector2(Mathf.Round(transform.position.x / gridCount) * gridCount, Mathf.Round(transform.position.y / gridCount) * gridCount);
     }
 }
