@@ -3,7 +3,7 @@ using UnityEngine.EventSystems;
 
 public class SplitScreen : MonoBehaviour, IDragHandler, IBeginDragHandler, IEndDragHandler
 {
-    private int gridCount = 4;
+    private int gridCount = 10;
 
     public void OnBeginDrag(PointerEventData eventData)
     {
