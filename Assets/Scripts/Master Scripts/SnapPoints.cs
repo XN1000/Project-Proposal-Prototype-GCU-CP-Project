@@ -5,7 +5,7 @@ public class SnapPoints : MonoBehaviour
 {
     public List <Transform> snapPoints;
     public List <Draggables> draggableObjects;
-    public float snappingRange = 10f;
+    private float snappingRange = 10f;
 
     void Start()
     {
