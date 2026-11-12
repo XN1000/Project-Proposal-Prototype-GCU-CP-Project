@@ -26,6 +26,6 @@ public class TestDragging : MonoBehaviour, IEndDragHandler, IBeginDragHandler, I
 
     public void OnEndDrag(PointerEventData eventData)
     {
-
+        swapItem.NullifyDraggedItem();
     }
 }
