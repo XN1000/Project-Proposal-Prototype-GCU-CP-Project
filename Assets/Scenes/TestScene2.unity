@@ -382,6 +382,7 @@ GameObject:
   - component: {fileID: 411854154}
   - component: {fileID: 411854156}
   - component: {fileID: 411854155}
+  - component: {fileID: 411854157}
   m_Layer: 5
   m_Name: Cam3
   m_TagString: Untagged
@@ -443,6 +444,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 411854153}
   m_CullTransparentMesh: 1
+--- !u!114 &411854157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 411854153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
+  swapItem: {fileID: 0}
 --- !u!1 &486347883
 GameObject:
   m_ObjectHideFlags: 0
@@ -505,7 +519,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!114 &519420030
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1033,6 +1047,7 @@ GameObject:
   - component: {fileID: 1017319854}
   - component: {fileID: 1017319856}
   - component: {fileID: 1017319855}
+  - component: {fileID: 1017319857}
   m_Layer: 5
   m_Name: Panel
   m_TagString: Untagged
@@ -1095,6 +1110,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1017319853}
   m_CullTransparentMesh: 1
+--- !u!114 &1017319857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1017319853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6002b0008652e0a45a10d25f51dc3372, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestSwapping
+  items: []
+  currentItemDragged: {fileID: 0}
+  itemToBeSwapped: {fileID: 0}
 --- !u!4 &1074134048 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8263468793505176501, guid: fa8304a896ccf8946a1959ccf1fc7fe1, type: 3}
@@ -1115,7 +1145,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1075279038}
   m_Layer: 0
-  m_Name: Environment
+  m_Name: Playable Environment
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1293,6 +1323,7 @@ GameObject:
   - component: {fileID: 1295845500}
   - component: {fileID: 1295845502}
   - component: {fileID: 1295845501}
+  - component: {fileID: 1295845503}
   m_Layer: 5
   m_Name: Cam2
   m_TagString: Untagged
@@ -1354,6 +1385,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1295845499}
   m_CullTransparentMesh: 1
+--- !u!114 &1295845503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295845499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
+  swapItem: {fileID: 0}
 --- !u!1 &1304926801
 GameObject:
   m_ObjectHideFlags: 0
@@ -1365,6 +1409,7 @@ GameObject:
   - component: {fileID: 1304926802}
   - component: {fileID: 1304926804}
   - component: {fileID: 1304926803}
+  - component: {fileID: 1304926805}
   m_Layer: 5
   m_Name: Cam4
   m_TagString: Untagged
@@ -1426,6 +1471,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1304926801}
   m_CullTransparentMesh: 1
+--- !u!114 &1304926805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304926801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
+  swapItem: {fileID: 0}
 --- !u!1001 &1334117515
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1824,6 +1882,7 @@ GameObject:
   - component: {fileID: 1394047570}
   - component: {fileID: 1394047572}
   - component: {fileID: 1394047571}
+  - component: {fileID: 1394047573}
   m_Layer: 5
   m_Name: Cam1
   m_TagString: Untagged
@@ -1885,6 +1944,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1394047569}
   m_CullTransparentMesh: 1
+--- !u!114 &1394047573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1394047569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
+  swapItem: {fileID: 0}
 --- !u!1 &1400274677
 GameObject:
   m_ObjectHideFlags: 0
@@ -2673,6 +2745,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 619394802}
   - {fileID: 825375427}
+  - {fileID: 1075279038}
   - {fileID: 574282551}
   - {fileID: 325666740}
-  - {fileID: 1075279038}
