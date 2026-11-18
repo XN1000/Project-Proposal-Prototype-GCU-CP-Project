@@ -33,8 +33,6 @@ public class ObjectSwapping : MonoBehaviour, IPointerEnterHandler, IPointerExitH
 
     public void OnDrop(PointerEventData eventData)
     {
-        Debug.Log(eventData.pointerDrag.name + " was dropped on " + gameObject.name);
-
         ObjectDragging draggedObject = eventData.pointerDrag.GetComponent<ObjectDragging>();
         if (draggedObject != null)
         {

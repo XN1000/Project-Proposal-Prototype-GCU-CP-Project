@@ -10,7 +10,7 @@ public class ObjectDragging : MonoBehaviour, IBeginDragHandler, IEndDragHandler,
     public Transform placeholderPoint = null;
 
     GameObject placeholderObj = null;
-    
+
 
     public void OnBeginDrag(PointerEventData eventData)
     {
@@ -31,8 +31,9 @@ public class ObjectDragging : MonoBehaviour, IBeginDragHandler, IEndDragHandler,
         returnPoint = this.transform.parent;
         placeholderPoint = returnPoint;
         this.transform.SetParent(this.transform.parent.parent);
+        //this.transform.SetParent(this.transform.root);
 
-        //GetComponent<GridLayoutGroup>();
+        GetComponent<CanvasGroup>().blocksRaycasts = false;
     }
 
     public void OnDrag(PointerEventData eventData)
@@ -61,7 +62,6 @@ public class ObjectDragging : MonoBehaviour, IBeginDragHandler, IEndDragHandler,
                 break;
             }
         }
-
         placeholderObj.transform.SetSiblingIndex(newSiblingIndex);
     }
 
@@ -74,6 +74,6 @@ public class ObjectDragging : MonoBehaviour, IBeginDragHandler, IEndDragHandler,
 
         Destroy(placeholderObj);
 
-        //GetComponent<GridLayoutGroup>();
+        GetComponent<CanvasGroup>().blocksRaycasts = true;
     }
 }

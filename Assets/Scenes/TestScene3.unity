@@ -449,6 +449,8 @@ GameObject:
   - component: {fileID: 411854156}
   - component: {fileID: 411854155}
   - component: {fileID: 411854157}
+  - component: {fileID: 411854158}
+  - component: {fileID: 411854159}
   m_Layer: 5
   m_Name: Cam3
   m_TagString: Untagged
@@ -524,6 +526,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
   returnPoint: {fileID: 0}
   placeholderPoint: {fileID: 0}
+--- !u!114 &411854158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 411854153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: 960
+  m_PreferredHeight: 545.4
+  m_FlexibleWidth: 0
+  m_FlexibleHeight: 0
+  m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
+--- !u!225 &411854159
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 411854153}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &486347883
 GameObject:
   m_ObjectHideFlags: 0
@@ -1414,6 +1450,8 @@ GameObject:
   - component: {fileID: 1295845502}
   - component: {fileID: 1295845501}
   - component: {fileID: 1295845503}
+  - component: {fileID: 1295845504}
+  - component: {fileID: 1295845505}
   m_Layer: 5
   m_Name: Cam2
   m_TagString: Untagged
@@ -1489,6 +1527,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
   returnPoint: {fileID: 0}
   placeholderPoint: {fileID: 0}
+--- !u!114 &1295845504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295845499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: 960
+  m_PreferredHeight: 545.4
+  m_FlexibleWidth: 0
+  m_FlexibleHeight: 0
+  m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
+--- !u!225 &1295845505
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295845499}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1304926801
 GameObject:
   m_ObjectHideFlags: 0
@@ -1501,6 +1573,8 @@ GameObject:
   - component: {fileID: 1304926804}
   - component: {fileID: 1304926803}
   - component: {fileID: 1304926805}
+  - component: {fileID: 1304926806}
+  - component: {fileID: 1304926807}
   m_Layer: 5
   m_Name: Cam4
   m_TagString: Untagged
@@ -1576,6 +1650,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
   returnPoint: {fileID: 0}
   placeholderPoint: {fileID: 0}
+--- !u!114 &1304926806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304926801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: 960
+  m_PreferredHeight: 545.4
+  m_FlexibleWidth: 0
+  m_FlexibleHeight: 0
+  m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
+--- !u!225 &1304926807
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304926801}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &1334117515
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1975,6 +2083,8 @@ GameObject:
   - component: {fileID: 1394047572}
   - component: {fileID: 1394047571}
   - component: {fileID: 1394047573}
+  - component: {fileID: 1394047574}
+  - component: {fileID: 1394047575}
   m_Layer: 5
   m_Name: Cam1
   m_TagString: Untagged
@@ -2050,6 +2160,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
   returnPoint: {fileID: 0}
   placeholderPoint: {fileID: 0}
+--- !u!114 &1394047574
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1394047569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: 960
+  m_PreferredHeight: 545.4
+  m_FlexibleWidth: 0
+  m_FlexibleHeight: 0
+  m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
+--- !u!225 &1394047575
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1394047569}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1400274677
 GameObject:
   m_ObjectHideFlags: 0
