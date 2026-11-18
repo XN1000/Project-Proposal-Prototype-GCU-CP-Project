@@ -3,9 +3,9 @@ using UnityEngine.EventSystems;
 
 public class ObjectSwapping : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IDropHandler
 {
-    void IPointerEnterHandler.OnPointerEnter(PointerEventData eventData)
+    public void OnPointerEnter(PointerEventData eventData)
     {
-        if (eventData.pointerDrag = null)
+        if (eventData.pointerDrag == null)
         {
             return;
         }
@@ -17,9 +17,9 @@ public class ObjectSwapping : MonoBehaviour, IPointerEnterHandler, IPointerExitH
         }
     }
 
-    void IPointerExitHandler.OnPointerExit(PointerEventData eventData)
+    public void OnPointerExit(PointerEventData eventData)
     {
-        if (eventData.pointerDrag = null)
+        if (eventData.pointerDrag == null)
         {
             return;
         }
@@ -31,7 +31,7 @@ public class ObjectSwapping : MonoBehaviour, IPointerEnterHandler, IPointerExitH
         }
     }
 
-    void IDropHandler.OnDrop(PointerEventData eventData)
+    public void OnDrop(PointerEventData eventData)
     {
         Debug.Log(eventData.pointerDrag.name + " was dropped on " + gameObject.name);
 

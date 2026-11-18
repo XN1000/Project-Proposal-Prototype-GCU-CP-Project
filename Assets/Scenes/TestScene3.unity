@@ -519,10 +519,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 411854153}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Script: {fileID: 11500000, guid: f7b9088d4bbb2cb4a9a188995ddc058b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
-  swapItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
+  returnPoint: {fileID: 0}
+  placeholderPoint: {fileID: 0}
 --- !u!1 &486347883
 GameObject:
   m_ObjectHideFlags: 0
@@ -1081,12 +1082,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1017319853}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6002b0008652e0a45a10d25f51dc3372, type: 3}
+  m_Script: {fileID: 11500000, guid: b28193eed6d53c649a93bdece840f75e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TestSwapping
-  items: []
-  currentItemDragged: {fileID: 0}
-  itemToBeSwapped: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectSwapping
 --- !u!1001 &1022285169
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1486,10 +1484,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1295845499}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Script: {fileID: 11500000, guid: f7b9088d4bbb2cb4a9a188995ddc058b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
-  swapItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
+  returnPoint: {fileID: 0}
+  placeholderPoint: {fileID: 0}
 --- !u!1 &1304926801
 GameObject:
   m_ObjectHideFlags: 0
@@ -1572,10 +1571,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1304926801}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Script: {fileID: 11500000, guid: f7b9088d4bbb2cb4a9a188995ddc058b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
-  swapItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
+  returnPoint: {fileID: 0}
+  placeholderPoint: {fileID: 0}
 --- !u!1001 &1334117515
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2045,10 +2045,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1394047569}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad46dc6f02e09ba469e3093afbe10b66, type: 3}
+  m_Script: {fileID: 11500000, guid: f7b9088d4bbb2cb4a9a188995ddc058b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TestDragging
-  swapItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDragging
+  returnPoint: {fileID: 0}
+  placeholderPoint: {fileID: 0}
 --- !u!1 &1400274677
 GameObject:
   m_ObjectHideFlags: 0
