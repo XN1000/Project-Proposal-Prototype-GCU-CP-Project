@@ -1,7 +1,6 @@
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using System.Collections.Generic;
 
 public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler, IDragHandler
 {
@@ -9,11 +8,40 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
 
     [SerializeField] private SwappingItems swapItem;            // Defines the item swapping script as a variable to recognise its functions.
 
+    [SerializeField] private Vector2 screenEdge;                // Defines a Vector 2 representative of a variable for the current screen width/height.
+
+    [SerializeField] private float objectHalfPointX = 4.45f;    // 
+
+    [SerializeField] private float objectHalfPointY = 2.5f;
+
 
     void Start()
     {
         rectTransform = GetComponent<RectTransform>();          // Recognises the RectTransform component in the script-attached object through the defined variable.
         swapItem = GetComponentInParent<SwappingItems>();       // Recognises the item swapping script through the defined varable.
+        screenEdge = Camera.main.ScreenToWorldPoint
+        (new Vector2(Screen.width, Screen.height));             // 
+    }
+
+    void Update()
+    {
+        ConstrictToScreen();                                    // Calls the ConstrictToScreen function.
+    }
+
+    public void ConstrictToScreen()
+    {
+        float clampX = Mathf.Clamp(rectTransform.position.x,
+        -screenEdge.x + objectHalfPointX,
+        screenEdge.x - objectHalfPointX);                       // Limits object from moving beyond the screen width values.
+
+        float clampY = Mathf.Clamp(rectTransform.position.y,
+        -screenEdge.y + objectHalfPointY,
+        screenEdge.y - objectHalfPointY);                       // Limits object from moving beyond the screen height values.
+
+        Vector2 objectPos = rectTransform.position;             //
+        objectPos.x = clampX;                                   //
+        objectPos.y = clampY;                                   //
+        rectTransform.position = objectPos;                     //
     }
 
     public void OnBeginDrag(PointerEventData eventData)
