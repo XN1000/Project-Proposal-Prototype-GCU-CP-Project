@@ -1,6 +1,10 @@
-using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.EventSystems;
+
+/*
+    >>> THIS SCRIPT IS RESPONSIBLE FOR DRAGGABLE OBJECT MOVEMENT <<<
+    >>> GUIDANCE USED FROM 'Code With K' AND 'Wild Cockatiel Games' ON YOUTUBE. <<<
+*/
 
 public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler, IDragHandler
 {
@@ -8,11 +12,11 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
 
     [SerializeField] private SwappingItems swapItem;            // Defines the item swapping script as a variable to recognise its functions.
 
-    [SerializeField] private Vector2 screenEdge;                // Defines a Vector 2 representative of a variable for the current screen width/height.
+    [SerializeField] private Vector2 screenEdge;                // Defines a Vector2 representative of a variable for the current screen width/height.
 
-    [SerializeField] private float objectHalfPointX = 4.45f;    // 
+    [SerializeField] private float objectHalfPointX = 4.45f;    // Defines a float as variable that represents an offset X value for the screen constriction.
 
-    [SerializeField] private float objectHalfPointY = 2.5f;
+    [SerializeField] private float objectHalfPointY = 2.5f;     // Defines a float as variable that represents an offset Y value for the screen constriction.
 
 
     void Start()
@@ -20,7 +24,7 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
         rectTransform = GetComponent<RectTransform>();          // Recognises the RectTransform component in the script-attached object through the defined variable.
         swapItem = GetComponentInParent<SwappingItems>();       // Recognises the item swapping script through the defined varable.
         screenEdge = Camera.main.ScreenToWorldPoint
-        (new Vector2(Screen.width, Screen.height));             // 
+        (new Vector2(Screen.width, Screen.height));             // Converts the screen width and height values to a Vector2 values that can be used.
     }
 
     void Update()
@@ -32,16 +36,16 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
     {
         float clampX = Mathf.Clamp(rectTransform.position.x,
         -screenEdge.x + objectHalfPointX,
-        screenEdge.x - objectHalfPointX);                       // Limits object from moving beyond the screen width values.
+        screenEdge.x - objectHalfPointX);                       // Calculates the limit of where objects cannot move beyond the screen width.
 
         float clampY = Mathf.Clamp(rectTransform.position.y,
         -screenEdge.y + objectHalfPointY,
-        screenEdge.y - objectHalfPointY);                       // Limits object from moving beyond the screen height values.
+        screenEdge.y - objectHalfPointY);                       // Calculates the limit of where objects cannot move beyond the screen height.
 
-        Vector2 objectPos = rectTransform.position;             //
-        objectPos.x = clampX;                                   //
-        objectPos.y = clampY;                                   //
-        rectTransform.position = objectPos;                     //
+        Vector2 objectPos = rectTransform.position;             // Sets the current object position to the
+        objectPos.x = clampX;                                   // Limits where objects can move within the screen width so that they cannot move outside of it.
+        objectPos.y = clampY;                                   // Limits where objects can move within the screen height so that they cannot move outside of it.
+        rectTransform.position = objectPos;                     // Enforces the above limitations on the object's position, should they meet the screen edges.
     }
 
     public void OnBeginDrag(PointerEventData eventData)

@@ -1,6 +1,11 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/*
+    >>> THIS SCRIPT IS RESPONSIBLE FOR DRAGGABLE OBJECT REPLACEMENT/SWAPPING <<<
+    >>> GUIDANCE USED FROM 'Code With K' ON YOUTUBE. <<<
+*/
+
 public class SwappingItems : MonoBehaviour
 {
     [SerializeField] private List<DraggableItems> items;                        // Defines the amount of draggable objects through a list.
