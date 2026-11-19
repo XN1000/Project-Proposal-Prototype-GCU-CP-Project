@@ -5,29 +5,29 @@ using System.Collections.Generic;
 
 public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler, IDragHandler
 {
-    [SerializeField] private RectTransform rectTransform;
+    [SerializeField] private RectTransform rectTransform;       // Defines the RectTransform component as a variable for object movement/position.
 
-    [SerializeField] private SwappingItems swapItem;
+    [SerializeField] private SwappingItems swapItem;            // Defines the item swapping script as a variable to recognise its functions.
 
 
     void Start()
     {
-        rectTransform = GetComponent<RectTransform>();
-        swapItem = GetComponentInParent<SwappingItems>();
+        rectTransform = GetComponent<RectTransform>();          // Recognises the RectTransform component in the script-attached object through the defined variable.
+        swapItem = GetComponentInParent<SwappingItems>();       // Recognises the item swapping script through the defined varable.
     }
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        swapItem.SetDraggedItem(rectTransform);
+        swapItem.SetDraggedItem(rectTransform);                 // Calls the SetDraggedItem function and uses it to track object position when the mouse is interacting with it.
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        rectTransform.anchoredPosition += eventData.delta;
+        rectTransform.anchoredPosition += eventData.delta;      // Manipulates the position of the script-attached object by making it follow mouse movement whilst dragged.
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        swapItem.NullifyDraggedItem();
+        swapItem.NullifyDraggedItem();                          // Calls the NullifyDraggedItem function and uses it to stop tracking object position when the mouse stops interacting with it.
     }
 }

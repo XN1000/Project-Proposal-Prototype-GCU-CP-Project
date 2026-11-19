@@ -603,11 +603,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 411854153}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5b9039b5287bc0459d8170cc00f67d8, type: 3}
+  m_Script: {fileID: 11500000, guid: b5d2397f3ba71aa488939691238c8bca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MyDragScript
+  m_EditorClassIdentifier: Assembly-CSharp::DraggableItems
   rectTransform: {fileID: 0}
-  isDraggingObject: 0
+  swapItem: {fileID: 0}
 --- !u!1 &486347883
 GameObject:
   m_ObjectHideFlags: 0
@@ -1273,6 +1273,7 @@ GameObject:
   - component: {fileID: 1017319854}
   - component: {fileID: 1017319856}
   - component: {fileID: 1017319855}
+  - component: {fileID: 1017319857}
   m_Layer: 5
   m_Name: Camera Panel
   m_TagString: Untagged
@@ -1335,6 +1336,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1017319853}
   m_CullTransparentMesh: 1
+--- !u!114 &1017319857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1017319853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44bc2b694cd310042a358200d94022fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwappingItems
+  items: []
+  currentItemDragged: {fileID: 0}
+  itemToBeSwapped: {fileID: 0}
 --- !u!4 &1074134048 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8263468793505176501, guid: fa8304a896ccf8946a1959ccf1fc7fe1, type: 3}
@@ -1604,11 +1620,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1295845499}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5b9039b5287bc0459d8170cc00f67d8, type: 3}
+  m_Script: {fileID: 11500000, guid: b5d2397f3ba71aa488939691238c8bca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MyDragScript
+  m_EditorClassIdentifier: Assembly-CSharp::DraggableItems
   rectTransform: {fileID: 0}
-  isDraggingObject: 0
+  swapItem: {fileID: 0}
 --- !u!1 &1304926801
 GameObject:
   m_ObjectHideFlags: 0
@@ -1691,11 +1707,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1304926801}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5b9039b5287bc0459d8170cc00f67d8, type: 3}
+  m_Script: {fileID: 11500000, guid: b5d2397f3ba71aa488939691238c8bca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MyDragScript
+  m_EditorClassIdentifier: Assembly-CSharp::DraggableItems
   rectTransform: {fileID: 0}
-  isDraggingObject: 0
+  swapItem: {fileID: 0}
 --- !u!1001 &1334117515
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2165,11 +2181,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1394047569}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c5b9039b5287bc0459d8170cc00f67d8, type: 3}
+  m_Script: {fileID: 11500000, guid: b5d2397f3ba71aa488939691238c8bca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MyDragScript
+  m_EditorClassIdentifier: Assembly-CSharp::DraggableItems
   rectTransform: {fileID: 0}
-  isDraggingObject: 0
+  swapItem: {fileID: 0}
 --- !u!1 &1400274677
 GameObject:
   m_ObjectHideFlags: 0

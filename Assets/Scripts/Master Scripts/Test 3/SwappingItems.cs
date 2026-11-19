@@ -4,23 +4,23 @@ using UnityEngine.SocialPlatforms;
 
 public class SwappingItems : MonoBehaviour
 {
-    [SerializeField] private List<DraggableItems> items;
+    [SerializeField] private List<DraggableItems> items;                        // Defines the amount of draggable objects through a list.
 
-    [SerializeField] private RectTransform currentItemDragged;
+    [SerializeField] private RectTransform currentItemDragged;                  // Defines the RectTransform component as a variable for the current object being dragged.
 
-    [SerializeField] private RectTransform itemToBeSwapped;
+    [SerializeField] private RectTransform itemToBeSwapped;                     // Defines the RectTransform component as a variable for the current object to be swapped.
 
 
     void Start()
     {
-        PopulateItems();
+        PopulateItems();                                                        // PopulateItems function is called at start.
     }
 
     void Update()
     {
         if (currentItemDragged != null)
         {
-            SwapDraggedItem();
+            SwapDraggedItem();                                                  // SwapDraggedItem fucntion is called if there is no object currently being dragged.
         }
     }
 
@@ -28,41 +28,45 @@ public class SwappingItems : MonoBehaviour
     {
         for (int i = 0; i < transform.childCount; i++)
         {
-            items.Add(transform.GetChild(i).GetComponent<DraggableItems>());
+            items.Add(transform.GetChild(i).GetComponent<DraggableItems>());    // Allows the list of draggable items (objects) to recognise object data (children and components).
         }
     }
 
     public void SetDraggedItem(RectTransform currentItemDragged)
     {
-        this.currentItemDragged = currentItemDragged;
+        this.currentItemDragged = currentItemDragged;                           // Recognises the item to be dragged by mouse as the current item being dragged.
     }
 
     public void NullifyDraggedItem()
     {
-        currentItemDragged = null;
+        currentItemDragged = null;                                              // Forgets the item being dragged by mouse, clearing its status to prevent confusion.
     }
 
     private void SwapDraggedItem()
     {
-        foreach (var item in items)
+        foreach (var item in items)                                             // Considers the following code to run for each draggable item:
         {
             if (item == currentItemDragged) 
             {
-                continue;
+                continue;                                                       // Checks if an item is currently being dragged then it shouldm't be interrupted.
             }
 
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(item.GetComponent<RectTransform>(), Input.mousePosition, Camera.main, out Vector2 localPoint);
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(item.GetComponent<RectTransform>(),
+            Input.mousePosition, Camera.main, out Vector2 localPoint);          // Actively checks if the object being dragged is meeting another draggable object.
 
             if (currentItemDragged.rect.Contains(localPoint))
             {
-                itemToBeSwapped = item.GetComponent<RectTransform>();
-                currentItemDragged.transform.SetSiblingIndex(item.transform.GetSiblingIndex());
-                itemToBeSwapped = null;
-                
+                itemToBeSwapped = item.GetComponent<RectTransform>();           // Recognises the RectTransform component from other draggable objects.
+
                 if (itemToBeSwapped == null)
                 {
-                    return;
+                    return;                                                     // Checks if an object hasn't been swapped yet then it will not interrupt.
                 }
+
+                currentItemDragged.transform.SetSiblingIndex
+                (item.transform.GetSiblingIndex());                             // Swaps the place of two draggable objects if they meet during one of them being dragged at/onto another.
+                
+                itemToBeSwapped = null;                                         // Clears the status of objects are being swapped to avoid confusion.
             }
         }
     }
