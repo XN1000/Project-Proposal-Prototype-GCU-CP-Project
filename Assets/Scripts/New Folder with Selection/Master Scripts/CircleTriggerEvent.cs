@@ -4,12 +4,15 @@ public class CircleTriggerEvent : MonoBehaviour
 {
     private bool circleTriggered = false;
 
-    private GameObject circlePlatform;
+    private GameObject circlePlatform1;
+
+    private GameObject circlePlatform2;
 
 
     void Start()
     {
-        circlePlatform = GameObject.FindGameObjectWithTag("CirclePlatform");
+        circlePlatform1 = GameObject.FindGameObjectWithTag("CirclePlatform");
+        circlePlatform2 = GameObject.FindGameObjectWithTag("CirclePlatform2");
     }
 
     void Update()
@@ -37,11 +40,13 @@ public class CircleTriggerEvent : MonoBehaviour
     {
         if (circleTriggered)
         {
-            circlePlatform.SetActive(true);
+            circlePlatform1.SetActive(true);
+            circlePlatform2.SetActive(false);
         }
         else
         {
-            circlePlatform.SetActive(false);
+            circlePlatform1.SetActive(false);
+            circlePlatform2.SetActive(true);
         }
     }
 }

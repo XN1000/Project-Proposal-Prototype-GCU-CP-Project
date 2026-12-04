@@ -4,12 +4,15 @@ public class TriangleTriggerEvent : MonoBehaviour
 {
     private bool triangleTriggered = false;
 
-    private GameObject trianglePlatform;
+    private GameObject trianglePlatform1;
+
+    private GameObject trianglePlatform2;
 
 
     void Start()
     {
-        trianglePlatform = GameObject.FindGameObjectWithTag("TrianglePlatform");
+        trianglePlatform1 = GameObject.FindGameObjectWithTag("TrianglePlatform");
+        trianglePlatform2 = GameObject.FindGameObjectWithTag("TrianglePlatform2");
     }
 
     void Update()
@@ -37,11 +40,13 @@ public class TriangleTriggerEvent : MonoBehaviour
     {
         if (triangleTriggered)
         {
-            trianglePlatform.SetActive(true);
+            trianglePlatform1.SetActive(true);
+            trianglePlatform2.SetActive(false);
         }
         else
         {
-            trianglePlatform.SetActive(false);
+            trianglePlatform1.SetActive(false);
+            trianglePlatform2.SetActive(true);
         }
     }
 }

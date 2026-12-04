@@ -21,6 +21,15 @@ TagManager:
   - TrianglePlatform
   - CirclePlatform
   - HexagonPlatform
+  - SquarePlatform2
+  - TrianglePlatform2
+  - CirclePlatform2
+  - HexagonPlatform2
+  - MasterPlatform
+  - MasterPlatform2
+  - MasterPlatform3
+  - MasterPlatform4
+  - MasterPlatform5
   layers:
   - Default
   - TransparentFX

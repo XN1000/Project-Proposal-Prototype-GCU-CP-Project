@@ -4,12 +4,15 @@ public class SquareTriggerEvent : MonoBehaviour
 {
     private bool squareTriggered = false;
 
-    private GameObject squarePlatform;
+    private GameObject squarePlatform1;
+
+    private GameObject squarePlatform2;
 
 
     void Start()
     {
-        squarePlatform = GameObject.FindGameObjectWithTag("SquarePlatform");
+        squarePlatform1 = GameObject.FindGameObjectWithTag("SquarePlatform");
+        squarePlatform2 = GameObject.FindGameObjectWithTag("SquarePlatform2");
     }
 
     void Update()
@@ -37,11 +40,13 @@ public class SquareTriggerEvent : MonoBehaviour
     {
         if (squareTriggered)
         {
-            squarePlatform.SetActive(true);
+            squarePlatform1.SetActive(true);
+            squarePlatform2.SetActive(true);
         }
         else
         {
-            squarePlatform.SetActive(false);
+            squarePlatform1.SetActive(false);
+            squarePlatform2.SetActive(false);
         }
     }
 }
