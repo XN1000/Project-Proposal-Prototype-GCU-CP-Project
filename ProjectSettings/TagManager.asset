@@ -8,6 +8,19 @@ TagManager:
   - Player2
   - Player3
   - Player4
+  - SquareTrigger
+  - TriangleTrigger
+  - CircleTrigger
+  - HexagonTrigger
+  - TriggerPlatform
+  - Player1Trigger
+  - Player2Trigger
+  - Player3Trigger
+  - Player4Trigger
+  - SquarePlatform
+  - TrianglePlatform
+  - CirclePlatform
+  - HexagonPlatform
   layers:
   - Default
   - TransparentFX
