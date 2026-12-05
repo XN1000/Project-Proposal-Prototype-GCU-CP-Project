@@ -7,6 +7,7 @@ public class OptionsManager : MonoBehaviour
 
     private bool optionsPanelEnabled = false;
 
+
     void Start()
     {
         optionsPanel.SetActive(false);

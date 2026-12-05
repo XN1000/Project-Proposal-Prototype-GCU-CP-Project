@@ -11,7 +11,15 @@ public class UIManager : MonoBehaviour
 
     public TMP_Text Player4ControlScheme;
 
+    public GameObject toggleButton;
+
     private bool uiEnabled = true;
+    
+
+    void Start()
+    {
+        toggleButton.SetActive(true);
+    }
 
     void Update()
     {
@@ -33,6 +41,7 @@ public class UIManager : MonoBehaviour
             Player2ControlScheme.enabled = true;
             Player3ControlScheme.enabled = true;
             Player4ControlScheme.enabled = true;
+            toggleButton.SetActive(true);
         }
         else
         {
@@ -40,6 +49,7 @@ public class UIManager : MonoBehaviour
             Player2ControlScheme.enabled = false;
             Player3ControlScheme.enabled = false;
             Player4ControlScheme.enabled = false;
+            toggleButton.SetActive(false);
         }
     }
 }
