@@ -30,6 +30,7 @@ TagManager:
   - MasterPlatform3
   - MasterPlatform4
   - MasterPlatform5
+  - SplitScreenToggle
   layers:
   - Default
   - TransparentFX

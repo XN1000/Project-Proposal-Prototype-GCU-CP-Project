@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -18,6 +19,8 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
 
     [SerializeField] private float objectHalfPointY = 2.5f;     // Defines a float as variable that represents an offset Y value for the screen constriction.
 
+    [SerializeField] private SplitscreenUIToggle splitscreenUIToggle;
+
 
     void Start()
     {
@@ -25,6 +28,9 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
         swapItem = GetComponentInParent<SwappingItems>();       // Recognises the item swapping script through the defined varable.
         screenEdge = Camera.main.ScreenToWorldPoint
         (new Vector2(Screen.width, Screen.height));             // Converts the screen width and height values to a Vector2 values that can be used.
+        splitscreenUIToggle = GameObject.
+        FindGameObjectWithTag("SplitScreenToggle").
+        GetComponent<SplitscreenUIToggle>();                    // Recognises the script from the split screen rearrangement UI button.
     }
 
     void Update()
@@ -50,16 +56,25 @@ public class DraggableItems : MonoBehaviour, IEndDragHandler, IBeginDragHandler,
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        swapItem.SetDraggedItem(rectTransform);                 // Calls the SetDraggedItem function and uses it to track object position when the mouse is interacting with it.
+        if (splitscreenUIToggle.toggleSplitScreenMoving == true)
+        {
+            swapItem.SetDraggedItem(rectTransform);             // Calls the SetDraggedItem function and uses it to track object position when the mouse is interacting with it.
+        }
     }
 
     public void OnDrag(PointerEventData eventData)
     {
-        rectTransform.anchoredPosition += eventData.delta;      // Manipulates the position of the script-attached object by making it follow mouse movement whilst dragged.
+        if (splitscreenUIToggle.toggleSplitScreenMoving == true)
+        {
+            rectTransform.anchoredPosition += eventData.delta;  // Manipulates the position of the script-attached object by making it follow mouse movement whilst dragged.
+        }
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        swapItem.NullifyDraggedItem();                          // Calls the NullifyDraggedItem function and uses it to stop tracking object position when the mouse stops interacting with it.
+        if (splitscreenUIToggle.toggleSplitScreenMoving == true)
+        {
+            swapItem.NullifyDraggedItem();                      // Calls the NullifyDraggedItem function and uses it to stop tracking object position when the mouse stops interacting with it.
+        }
     }
 }

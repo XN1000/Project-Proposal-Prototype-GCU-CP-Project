@@ -1663,6 +1663,7 @@ MonoBehaviour:
   screenEdge: {x: 0, y: 0}
   objectHalfPointX: 4.45
   objectHalfPointY: 2.5
+  splitscreenUIToggle: {fileID: 0}
 --- !u!1001 &449976235
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1748,7 +1749,7 @@ GameObject:
   - component: {fileID: 451587219}
   m_Layer: 5
   m_Name: SplitScreenToggleButton
-  m_TagString: Untagged
+  m_TagString: SplitScreenToggle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4268,6 +4269,7 @@ MonoBehaviour:
   screenEdge: {x: 0, y: 0}
   objectHalfPointX: 4.45
   objectHalfPointY: 2.5
+  splitscreenUIToggle: {fileID: 0}
 --- !u!1 &1304926801
 GameObject:
   m_ObjectHideFlags: 0
@@ -4359,6 +4361,7 @@ MonoBehaviour:
   screenEdge: {x: 0, y: 0}
   objectHalfPointX: 4.45
   objectHalfPointY: 2.5
+  splitscreenUIToggle: {fileID: 0}
 --- !u!1001 &1308630809
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4990,6 +4993,7 @@ MonoBehaviour:
   screenEdge: {x: 0, y: 0}
   objectHalfPointX: 4.45
   objectHalfPointY: 2.5
+  splitscreenUIToggle: {fileID: 0}
 --- !u!1 &1400274677
 GameObject:
   m_ObjectHideFlags: 0
